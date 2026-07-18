@@ -7,7 +7,7 @@ import java.sql.*;
 			
 			
 			return DriverManager.getConnection("jdbc:mysql://localhost:3306/student_management",
-	                "root","Moni@221424");
+	                "root","your_password");
 			
 		}
 		
