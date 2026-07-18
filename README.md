@@ -24,17 +24,17 @@ Data persistence using database connectivity
 
 Technologies used:
 
-Java
-JDBC
-SQL
-MySQL
+Java,
+JDBC,
+SQL,
+MySQL,
 Eclipse IDE
 
 Database Concepts Used: 
 
- CRUD Operations
- JOIN
- GROUP BY
- Aggregate Functions
- PreparedStatement
- ResultSet
+ CRUD Operations,
+ JOIN,
+ GROUP BY,
+ Aggregate Functions,
+ PreparedStatement,
+ ResultSet.
